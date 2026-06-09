@@ -1,0 +1,11 @@
+export { default as StoreHomePage } from "./StoreHomePage";
+export { default as ProductDetailsPage } from "./ProductDetailsPage";
+export { default as StoreProductListPage } from "./StoreProductListPage";
+export { default as StoreCartPage } from "./StoreCartPage";
+export { default as StoreOrdersPage } from "./StoreOrdersPage";
+export { default as StoreAccountPage } from "./StoreAccountPage";
+export { default as StorePaymentPage } from "./StorePaymentPage";
+export { default as StoreSettingsPage } from "./StoreSettingsPage";
+export { default as StoreLoginPage } from "./StoreLoginPage";
+export { default as StoreSignUpPage } from "./StoreSignUpPage";
+export { default as StoreForgotPasswordPage } from "./StoreForgotPasswordPage";
